@@ -182,13 +182,13 @@
             <version>4.0.0</version>
         </dependency>
 
-        <!--
-
         <dependency>
             <groupId>edu.stanford.protege</groupId>
             <artifactId>cellfie</artifactId>
-            <version>2.1.0</version>
+            <version>3.0.0</version>
         </dependency>
+
+        <!--
 
         <dependency>
             <groupId>edu.stanford.swrl</groupId>
